@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#FBF5EC">
-<title>O&amp;D Organizasyon · Söz ve nişan</title>
-<meta name="description" content="Söz ve nişan için masa kurulumu, ışıklandırma ve fotoğraf köşesi. Kurulum ve söküm dahil.">
+<title>O&amp;D Organizasyon · Söz, nişan ve açılış</title>
+<meta name="description" content="O&amp;D Organizasyon · Söz, nişan ve açılış. Masa kurulumu, ışıklandırma ve fotoğraf köşesi. Doğum günü, kurumsal etkinlik ve mezuniyet için de. İstanbul.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FBF5EC'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23F0883E'/%3E%3C/svg%3E">
 
 <script>
@@ -15,7 +15,8 @@
    ========================================================================== */
 const AYAR = {
   marka:     "O&D Organizasyon",               // marka adı
-  slogan:    "Söz ve nişan",                   // ismin altında duran tek satır
+  slogan:    "Söz, nişan, açılış",             // ismin altında duran tek satır
+  baslik:    "Söz, nişan ve açılış",           // sayfa başlığında ve arama sonucunda görünen hali
   sehir:     "İstanbul",                       // çalıştığın şehir
   telefon:   "0554 453 37 34",                 // ekranda görünen numara
   arama:     "+905544533734",                  // tel: bağlantısı için, ülke kodlu
@@ -105,6 +106,7 @@ h1{font-family:var(--serif);font-weight:300;font-size:clamp(2.25rem,4.7vw,3.6rem
   letter-spacing:-.015em;margin:20px 0 0}
 h1 em{font-style:italic;color:#C05C1F;text-shadow:0 0 26px rgba(240,136,62,.5),0 0 64px rgba(240,136,62,.22)}
 .lead{margin:24px 0 0;max-width:44ch;font-size:clamp(1rem,.5vw + .88rem,1.1rem);line-height:1.72;color:var(--muted)}
+.hero-sub{margin:16px 0 0;max-width:42ch;font-size:clamp(.92rem,.3vw + .84rem,1rem);line-height:1.6;color:var(--ink);opacity:.72}
 .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:20px;margin-top:32px}
 .btn{display:inline-flex;align-items:center;gap:11px;padding:16px 28px;border-radius:999px;background:var(--ink);color:var(--ivory);
   text-decoration:none;font-size:.92rem;letter-spacing:.02em;transition:transform .25s,box-shadow .25s;
@@ -269,7 +271,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
   <div class="wrap head-in">
     <a class="brand" href="#top">
       <b data-bind="marka">O&amp;D Organizasyon</b>
-      <span data-bind="slogan">Söz ve nişan</span>
+      <span data-bind="slogan">Söz, nişan, açılış</span>
     </a>
     <nav class="nav" aria-label="Bölümler">
       <a href="#hizmetler">Hizmetler</a>
@@ -289,8 +291,9 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
       background:radial-gradient(circle,rgba(255,170,96,.34),rgba(255,170,96,0) 68%)"></div>
     <div class="wrap hero-grid">
       <div class="reveal">
-        <p class="eyebrow">Söz · Nişan · Kurulum</p>
-        <h1>Söz ve nişan için masa, <em>ışık</em> ve fotoğraf köşesi kuruyoruz.</h1>
+        <p class="eyebrow">Söz · Nişan · Açılış</p>
+        <h1>Söz, nişan ve açılış için masa, <em>ışık</em> ve fotoğraf köşesi kuruyoruz.</h1>
+        <p class="hero-sub">Doğum günü, kurumsal etkinlik ve mezuniyet de aynı şekilde.</p>
         <p class="lead">Malzemesi de kurulumu da bizde. Siz sadece misafirlerinizi getiriyorsunuz.</p>
         <div class="cta-row">
           <a class="btn" href="#iletisim" data-wa>
@@ -312,9 +315,9 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
 
   <div class="strip" aria-hidden="true">
     <div class="strip-track">
-      <span>Söz masası</span><span>Nişan</span><span>Neon yazı</span><span>LED perde</span><span>Fotoğraf köşesi</span>
+      <span>Söz masası</span><span>Nişan</span><span>Açılış</span><span>Doğum günü</span><span>Mezuniyet</span><span>Neon yazı</span><span>LED perde</span><span>Fotoğraf köşesi</span>
       <span>Çiçek duvarı</span><span>Sandalye süsü</span><span>Karşılama masası</span><span>Kurulum · söküm</span>
-      <span>Söz masası</span><span>Nişan</span><span>Neon yazı</span><span>LED perde</span><span>Fotoğraf köşesi</span>
+      <span>Söz masası</span><span>Nişan</span><span>Açılış</span><span>Doğum günü</span><span>Mezuniyet</span><span>Neon yazı</span><span>LED perde</span><span>Fotoğraf köşesi</span>
       <span>Çiçek duvarı</span><span>Sandalye süsü</span><span>Karşılama masası</span><span>Kurulum · söküm</span>
     </div>
   </div>
@@ -330,7 +333,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
       <div class="svc">
         <article class="svc-item reveal">
           <p class="svc-num">01</p>
-          <h3>Söz ve nişan masası</h3>
+          <h3>Masa kurulumu</h3>
           <p>Mekâna göre masa kuruyoruz. Örtü, runner, çiçek, mum, isim kartı ve sandalye süsü bizden. Kurulumu ve sökümü biz yapıyoruz.</p>
           <ul class="inc">
             <li>Masa örtüsü ve runner</li>
@@ -381,7 +384,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
         <article class="card reveal">
           <p class="kicker">Başlangıç</p>
           <h3>Sade masa</h3>
-          <p>Kendi mekânınızda sade bir söz veya nişan için. Masayı kurarız, iş bitince toplarız.</p>
+          <p>Kendi mekânınızda sade bir masa için. Masayı kurarız, iş bitince toplarız.</p>
           <ul class="card-inc">
             <li>Masa, örtü, runner</li>
             <li>Çiçek, mum, isim kartı</li>
@@ -483,6 +486,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
       <div class="about">
         <div class="ph about-ph reveal" data-label="Fotoğraf · masa kurulumu"></div>
         <div class="about-body reveal">
+          <p>Söz, nişan, açılış, doğum günü, kurumsal etkinlik ve mezuniyet için aynı işi yapıyoruz.</p>
           <p><strong>Süsleme ve ışık yapıyoruz.</strong> Yemek, müzik ve fotoğrafçı işine girmiyoruz; onları ayrıca ayarlamanız gerekiyor.</p>
           <p>Tarihi, mekânı ve kişi sayısını söylüyorsunuz; gerisini biz planlıyoruz.</p>
           <p class="about-line">Önce mekâna bakıyoruz, ölçü alıyoruz, sonra teklif veriyoruz.</p>
@@ -517,7 +521,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
 
 <footer class="foot">
   <div class="wrap foot-in">
-    <span><b data-bind="marka">O&amp;D Organizasyon</b> &nbsp;·&nbsp; <span data-bind="slogan">Söz ve nişan</span></span>
+    <span><b data-bind="marka">O&amp;D Organizasyon</b> &nbsp;·&nbsp; <span data-bind="slogan">Söz, nişan, açılış</span></span>
     <span>© <span data-yil>2026</span> <span data-bind="marka">O&amp;D Organizasyon</span></span>
   </div>
 </footer>
@@ -528,7 +532,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
   d.classList.add('js');
   var all = function(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var waNum = String(AYAR.whatsapp || '').replace(/\D/g, '');
-  var waText = 'Merhaba, söz/nişan organizasyonu için teklif almak istiyorum. Tarih: … Mekân: … Kişi sayısı: …';
+  var waText = 'Merhaba, organizasyon için teklif almak istiyorum. Tarih: … Mekân: … Kişi sayısı: …';
   var waHref = waNum ? 'https://wa.me/' + waNum + '?text=' + encodeURIComponent(waText) : '#';
   var telDigits = String(AYAR.arama || AYAR.telefon || '').replace(/[^\d+]/g, '');
   var telHref = /^\+?\d{10,}$/.test(telDigits) ? 'tel:' + telDigits : '#';
@@ -549,7 +553,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
   all('[data-sehir]').forEach(function(el){ el.textContent = AYAR.sehir; });
   all('[data-yil]').forEach(function(el){ el.textContent = new Date().getFullYear(); });
 
-  document.title = AYAR.marka + ' · ' + AYAR.slogan;
+  document.title = AYAR.marka + ' · ' + (AYAR.baslik || AYAR.slogan);
   var meta = function(name, content){
     var sel = (name.indexOf('og:') === 0 ? 'meta[property="' + name + '"]' : 'meta[name="' + name + '"]');
     var m = document.head.querySelector(sel) || document.createElement('meta');
@@ -557,9 +561,9 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
     m.setAttribute('content', content);
     if (!m.parentNode) document.head.appendChild(m);
   };
-  meta('description', AYAR.slogan + ' · ' + AYAR.sehir + '. Masa kurulumu, ışıklandırma ve fotoğraf köşesi; kurulum ve söküm dahil.');
-  meta('og:title', AYAR.marka + ' · ' + AYAR.slogan);
-  meta('og:description', 'Söz ve nişan için masa, ışık ve fotoğraf köşesi. Kurulum ve söküm dahil.');
+  meta('description', AYAR.marka + ' · ' + (AYAR.baslik || AYAR.slogan) + '. Masa kurulumu, ışıklandırma ve fotoğraf köşesi. Doğum günü, kurumsal etkinlik ve mezuniyet için de. ' + AYAR.sehir + '.');
+  meta('og:title', AYAR.marka + ' · ' + (AYAR.baslik || AYAR.slogan));
+  meta('og:description', 'Söz, nişan ve açılış için masa, ışık ve fotoğraf köşesi. Doğum günü, kurumsal etkinlik ve mezuniyet de olur.');
   meta('og:type', 'website');
   meta('og:locale', 'tr_TR');
 
@@ -569,7 +573,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
     name: AYAR.marka,
-    description: AYAR.slogan + ' · masa kurulumu, ışıklandırma, fotoğraf köşesi.',
+    description: AYAR.slogan + ' · masa kurulumu, ışıklandırma, fotoğraf köşesi. Doğum günü, kurumsal etkinlik ve mezuniyet için de.',
     areaServed: AYAR.sehir
   };
   biz.telephone = String(AYAR.arama || AYAR.telefon);
