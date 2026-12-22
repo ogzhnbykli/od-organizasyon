@@ -162,6 +162,11 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
   font-size:.9rem;line-height:1.7;max-width:70ch}
 .note b{font-weight:500;color:var(--ink)}
 
+.phrases-note{margin:14px 0 0;font-size:.79rem;line-height:1.6;color:var(--muted)}
+.phrases{list-style:none;display:flex;flex-wrap:wrap;margin:8px 0 0;padding:0;font-family:var(--serif);font-style:italic;font-size:1.1rem;line-height:1.45;color:var(--ink2)}
+.phrases li{position:relative;padding-right:16px}
+.phrases li:not(:last-child)::after{content:"·";position:absolute;right:6px;color:var(--neon)}
+
 /* ---------- paketler ---------- */
 .pk{display:grid;gap:16px;margin-top:clamp(34px,5vw,56px)}
 @media(min-width:880px){.pk{grid-template-columns:repeat(3,1fr)}}
@@ -185,6 +190,25 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
 .card.feature .card-inc{color:rgba(255,246,234,.85)}
 .card.feature .card-cta a{color:#FFD9BA;border-color:rgba(240,136,62,.7)}
 .pk-foot{margin-top:22px;font-size:.84rem;color:var(--muted);line-height:1.7;max-width:64ch}
+
+/* ---------- seçenekler ---------- */
+.opts{margin-top:clamp(28px,4vw,46px)}
+.opt{padding-top:24px;border-top:1px solid var(--hair);margin-top:24px}
+.opt:first-child{margin-top:0}
+.opt h3{font-family:var(--serif);font-weight:400;font-size:1.24rem;line-height:1.25;margin:0 0 14px}
+.opt-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.opt-item{margin:0}
+.opt-item .ph{aspect-ratio:1/1;border-radius:16px}
+.opt-item .ph::after{font-size:.52rem;letter-spacing:.1em;padding:8px}
+.opt-item figcaption{margin-top:9px;font-size:.72rem;letter-spacing:.04em;color:var(--muted)}
+@media(min-width:840px){
+  .opt{display:grid;grid-template-columns:minmax(180px,240px) 1fr;gap:clamp(24px,4vw,48px);align-items:start;padding-top:26px;margin-top:26px}
+  .opt h3{margin:6px 0 0;font-size:1.35rem}
+  .opt-row{gap:16px}
+  .opt-item .ph{border-radius:18px}
+  .opt-item .ph::after{font-size:.6rem;letter-spacing:.14em;padding:12px}
+  .opt-item figcaption{font-size:.76rem}
+}
 
 /* ---------- galeri ---------- */
 .gal{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:clamp(32px,4vw,52px)}
@@ -250,6 +274,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
     <nav class="nav" aria-label="Bölümler">
       <a href="#hizmetler">Hizmetler</a>
       <a href="#paketler">Paketler</a>
+      <a href="#secenekler">Seçenekler</a>
       <a href="#galeri">Galeri</a>
       <a href="#biz">Biz</a>
     </nav>
@@ -287,9 +312,9 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
 
   <div class="strip" aria-hidden="true">
     <div class="strip-track">
-      <span>Söz masası</span><span>Nişan</span><span>Neon isim</span><span>LED perde</span><span>Fotoğraf köşesi</span>
+      <span>Söz masası</span><span>Nişan</span><span>Neon yazı</span><span>LED perde</span><span>Fotoğraf köşesi</span>
       <span>Çiçek duvarı</span><span>Sandalye süsü</span><span>Karşılama masası</span><span>Kurulum · söküm</span>
-      <span>Söz masası</span><span>Nişan</span><span>Neon isim</span><span>LED perde</span><span>Fotoğraf köşesi</span>
+      <span>Söz masası</span><span>Nişan</span><span>Neon yazı</span><span>LED perde</span><span>Fotoğraf köşesi</span>
       <span>Çiçek duvarı</span><span>Sandalye süsü</span><span>Karşılama masası</span><span>Kurulum · söküm</span>
     </div>
   </div>
@@ -299,7 +324,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
       <div class="sec-head reveal">
         <p class="label"><b>01</b><i></i>Hizmetler</p>
         <h2>Üç hizmetimiz var.</h2>
-        <p class="sec-lead">Listeyi kısa tutuyoruz. Kurulumu ve sökümü kendimiz yapıyoruz, başkasına devretmiyoruz. Yazmadığımız işi yapmıyoruz.</p>
+        <p class="sec-lead">Listeyi kısa tutuyoruz. Yazmadığımız işi yapmıyoruz.</p>
       </div>
 
       <div class="svc">
@@ -317,9 +342,11 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
         <article class="svc-item reveal">
           <p class="svc-num">02</p>
           <h3>Işıklandırma</h3>
-          <p>Neon isim yazısı, LED perde, spot ve mum ışığı kuruyoruz. Işığı fotoğraf çekilecek yere göre ayarlıyoruz; yüzler karanlık çıkmasın diye.</p>
+          <p>Neon yazı, LED perde, spot ve mum ışığı kuruyoruz. Işığı fotoğraf çekilecek yere göre ayarlıyoruz; yüzler karanlık çıkmasın diye.</p>
+          <p class="phrases-note">Neon yazı hazır geliyor; aşağıdaki listeden seçiyorsunuz, liste zamanla büyüyor.</p>
+          <ul class="phrases"><li>Hoşgeldiniz</li><li>Sözümüz söz gibi</li><li>Herşey aşk için</li></ul>
           <ul class="inc">
-            <li>Neon isim tabelası</li>
+            <li>Neon yazı (hazır listeden)</li>
             <li>LED perde</li>
             <li>Spot ve ışık ayarı</li>
             <li>Kablo ve priz</li>
@@ -347,7 +374,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
       <div class="sec-head reveal">
         <p class="label"><b>02</b><i></i>Paketler</p>
         <h2>Üç paketimiz var.</h2>
-        <p class="sec-lead">Hangisini seçeceğiniz mekâna, masa sayısına ve misafir sayısına bağlı. Fiyatı teklifte yazıyoruz; her işte malzeme ve süre değişiyor.</p>
+        <p class="sec-lead">Hangisini seçeceğiniz mekâna, masa sayısına ve misafir sayısına bağlı. Fiyatı teklifte yazıyoruz; malzeme ve iş her seferinde değişiyor.</p>
       </div>
 
       <div class="pk">
@@ -366,10 +393,10 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
         <article class="card feature reveal">
           <p class="kicker">Masa ve ışık</p>
           <h3>Işıklı kurulum</h3>
-          <p>Sade masaya ek olarak neon isim yazısı ve LED perde. Akşam yapılan organizasyonlarda ışık şart.</p>
+          <p>Sade masaya ek olarak neon yazı ve LED perde. Akşam yapılan organizasyonlarda ışık şart.</p>
           <ul class="card-inc">
             <li>Sade masanın tamamı</li>
-            <li>Neon isim yazısı</li>
+            <li>Neon yazı (hazır listeden)</li>
             <li>LED perde veya spot</li>
             <li>Yerinde ışık ayarı</li>
           </ul>
@@ -393,16 +420,52 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
     </div>
   </section>
 
+  <section class="sec" id="secenekler">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="label"><b>03</b><i></i>Seçenekler</p>
+        <h2>Modeli paketi seçerken söylüyorsunuz.</h2>
+        <p class="sec-lead">Stant, tepsi, sehpa ve oturak modelleri aşağıda. Hangisini istediğinizi söylüyorsunuz, teklifi ona göre hazırlıyoruz.</p>
+      </div>
+      <div class="opts">
+        <div class="opt reveal">
+          <h3>Stant çeşitleri</h3>
+          <div class="opt-row">
+            <figure class="opt-item"><div class="ph" data-label="Fotoğraf"></div><figcaption>Model adı</figcaption></figure>
+            <figure class="opt-item"><div class="ph" data-label="Fotoğraf"></div><figcaption>Model adı</figcaption></figure>
+            <figure class="opt-item"><div class="ph" data-label="Fotoğraf"></div><figcaption>Model adı</figcaption></figure>
+          </div>
+        </div>
+        <div class="opt reveal">
+          <h3>Tepsi çeşitleri</h3>
+          <div class="opt-row">
+            <figure class="opt-item"><div class="ph" data-label="Fotoğraf"></div><figcaption>Model adı</figcaption></figure>
+            <figure class="opt-item"><div class="ph" data-label="Fotoğraf"></div><figcaption>Model adı</figcaption></figure>
+            <figure class="opt-item"><div class="ph" data-label="Fotoğraf"></div><figcaption>Model adı</figcaption></figure>
+          </div>
+        </div>
+        <div class="opt reveal">
+          <h3>Sehpa ve oturak türleri</h3>
+          <div class="opt-row">
+            <figure class="opt-item"><div class="ph" data-label="Fotoğraf"></div><figcaption>Model adı</figcaption></figure>
+            <figure class="opt-item"><div class="ph" data-label="Fotoğraf"></div><figcaption>Model adı</figcaption></figure>
+            <figure class="opt-item"><div class="ph" data-label="Fotoğraf"></div><figcaption>Model adı</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="sec" id="galeri">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="label"><b>03</b><i></i>Galeri</p>
+        <p class="label"><b>04</b><i></i>Galeri</p>
         <h2>Kurduğumuz yerlerden fotoğraflar.</h2>
         <p class="sec-lead">Fotoğrafları buraya koyacağız. Hepsi bizim kurduğumuz yerlerden olacak; hazır görsel kullanmıyoruz.</p>
       </div>
       <div class="gal reveal">
         <div class="ph" data-label="Söz masası"></div>
-        <div class="ph" data-label="Neon isim"></div>
+        <div class="ph" data-label="Neon yazı"></div>
         <div class="ph" data-label="Fotoğraf köşesi"></div>
         <div class="ph" data-label="Nişan masası"></div>
         <div class="ph" data-label="LED perde"></div>
@@ -414,13 +477,12 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
   <section class="sec" id="biz">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="label"><b>04</b><i></i>Biz</p>
-        <h2>İki kişiyiz.</h2>
+        <p class="label"><b>05</b><i></i>Biz</p>
+        <h2>Nasıl çalışıyoruz</h2>
       </div>
       <div class="about">
-        <div class="ph about-ph reveal" data-label="Fotoğraf · ikimiz, kurulum sırasında"></div>
+        <div class="ph about-ph reveal" data-label="Fotoğraf · masa kurulumu"></div>
         <div class="about-body reveal">
-          <p>Biri ışığı, diğeri masayı kuruyor. Kurulumda ikimizden biri mutlaka oluyor. İşi başka bir ekibe devretmiyoruz.</p>
           <p><strong>Süsleme ve ışık yapıyoruz.</strong> Yemek, müzik ve fotoğrafçı işine girmiyoruz; onları ayrıca ayarlamanız gerekiyor.</p>
           <p>Tarihi, mekânı ve kişi sayısını söylüyorsunuz; gerisini biz planlıyoruz.</p>
           <p class="about-line">Önce mekâna bakıyoruz, ölçü alıyoruz, sonra teklif veriyoruz.</p>
@@ -434,7 +496,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
       background:radial-gradient(circle,rgba(255,170,96,.3),rgba(255,170,96,0) 70%)"></div>
     <div class="wrap contact-in">
       <div class="reveal">
-        <p class="label"><b>05</b><i></i>İletişim</p>
+        <p class="label"><b>06</b><i></i>İletişim</p>
         <h2>Tarihi ve mekânı söyleyin, teklifi gönderelim.</h2>
         <p class="sec-lead">Tarih, mekân ve yaklaşık kişi sayısı yeterli. WhatsApp'tan yazın, oradan cevap veriyoruz.</p>
         <div class="cta-row">
