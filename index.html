@@ -149,10 +149,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
 
 /* ---------- hizmetler ---------- */
 .svc{display:grid;gap:34px;margin-top:clamp(34px,5vw,58px)}
-@media(min-width:840px){.svc{grid-template-columns:repeat(3,1fr);gap:0}
-  .svc-item{padding:0 clamp(20px,2.6vw,34px);border-left:1px solid var(--hair)}
-  .svc-item:first-child{padding-left:0;border-left:0}
-  .svc-item:last-child{padding-right:0}}
+@media(min-width:840px){.svc{grid-template-columns:repeat(2,1fr);gap:0} .svc-item{padding:0 clamp(20px,2.6vw,34px);border-left:1px solid var(--hair)} .svc-item:nth-child(odd){padding-left:0;border-left:0} .svc-item:nth-child(even){padding-right:0} .svc-item:nth-child(n+3){border-top:1px solid var(--hair);padding-top:clamp(28px,3vw,38px)} .svc-item p{max-width:46ch}}
 .svc-num{font-family:var(--serif);font-size:.9rem;letter-spacing:.14em;color:var(--neon)}
 .svc h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.35rem,2.2vw,1.6rem);line-height:1.25;margin:14px 0 0}
 .svc p{margin:12px 0 0;color:var(--muted);line-height:1.74;font-size:.94rem}
@@ -315,9 +312,9 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
 
   <div class="strip" aria-hidden="true">
     <div class="strip-track">
-      <span>Söz masası</span><span>Nişan</span><span>Açılış</span><span>Doğum günü</span><span>Baby shower</span><span>Mezuniyet</span><span>Neon yazı</span><span>LED perde</span><span>Fotoğraf köşesi</span>
+      <span>Söz masası</span><span>Nişan</span><span>Açılış</span><span>Doğum günü</span><span>Baby shower</span><span>Mezuniyet</span><span>Neon yazı</span><span>LED perde</span><span>Arka plan</span><span>Balon süsleme</span><span>Fotoğraf köşesi</span>
       <span>Çiçek duvarı</span><span>Sandalye süsü</span><span>Karşılama masası</span><span>Kurulum · söküm</span>
-      <span>Söz masası</span><span>Nişan</span><span>Açılış</span><span>Doğum günü</span><span>Baby shower</span><span>Mezuniyet</span><span>Neon yazı</span><span>LED perde</span><span>Fotoğraf köşesi</span>
+      <span>Söz masası</span><span>Nişan</span><span>Açılış</span><span>Doğum günü</span><span>Baby shower</span><span>Mezuniyet</span><span>Neon yazı</span><span>LED perde</span><span>Arka plan</span><span>Balon süsleme</span><span>Fotoğraf köşesi</span>
       <span>Çiçek duvarı</span><span>Sandalye süsü</span><span>Karşılama masası</span><span>Kurulum · söküm</span>
     </div>
   </div>
@@ -326,7 +323,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
     <div class="wrap">
       <div class="sec-head reveal">
         <p class="label"><b>01</b><i></i>Hizmetler</p>
-        <h2>Üç hizmetimiz var.</h2>
+        <h2>Dört hizmetimiz var.</h2>
         <p class="sec-lead">Listeyi kısa tutuyoruz. Yazmadığımız işi yapmıyoruz.</p>
       </div>
 
@@ -357,6 +354,17 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
         </article>
         <article class="svc-item reveal">
           <p class="svc-num">03</p>
+          <h3>Arka plan ve balon</h3>
+          <p>Etkinliğin arkasına stant kuruyoruz, üstüne balon ve kumaş. Fotoğraf köşesiyle birlikte çalışıyor.</p>
+          <ul class="inc">
+            <li>Arka plan stant</li>
+            <li>Balon süsleme</li>
+            <li>Kumaş veya tül</li>
+            <li>Kurulum ve söküm</li>
+          </ul>
+        </article>
+        <article class="svc-item reveal">
+          <p class="svc-num">04</p>
           <h3>Fotoğraf köşesi</h3>
           <p>Arka fon, çiçek duvarı, ışık ve aksesuar kuruyoruz. Misafirler telefonla fotoğraf çekiyor; köşe düzgün olunca o fotoğraflar da düzgün çıkıyor.</p>
           <ul class="inc">
@@ -409,7 +417,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
         <article class="card reveal">
           <p class="kicker">Hepsi birlikte</p>
           <h3>Tam kurulum</h3>
-          <p>Masa, ışık ve fotoğraf köşesi birlikte. Misafirler gelmeden her şey kurulmuş oluyor.</p>
+          <p>Masa, ışık ve fotoğraf köşesi birlikte. İsterseniz arka plan ve balon da ekleniyor. Misafirler gelmeden her şey kurulmuş oluyor.</p>
           <ul class="card-inc">
             <li>Işıklı kurulumun tamamı</li>
             <li>Fotoğraf köşesi ve aksesuar</li>
