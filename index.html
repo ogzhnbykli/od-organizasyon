@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#FBF5EC">
-<title>O&amp;D Organizasyon · Söz, nişan ve açılış</title>
-<meta name="description" content="O&amp;D Organizasyon · Söz, nişan ve açılış. Masa kurulumu, ışıklandırma ve fotoğraf köşesi. Doğum günü, baby shower, kurumsal etkinlik ve mezuniyet için de. İstanbul.">
+<title>O&amp;D Organizasyon · Söz, nişan ve nikah</title>
+<meta name="description" content="Söz, nişan, kına, nikah, düğün, açılış, doğum günü, baby shower, mezuniyet, sünnet, yıl dönümü, kurumsal etkinlik için masa, ışık, arka plan ve fotoğraf köşesi kuruyoruz. İstanbul.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FBF5EC'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23F0883E'/%3E%3C/svg%3E">
 
 <script>
@@ -15,8 +15,8 @@
    ========================================================================== */
 const AYAR = {
   marka:     "O&D Organizasyon",               // marka adı
-  slogan:    "Söz, nişan, açılış",             // ismin altında duran tek satır
-  baslik:    "Söz, nişan ve açılış",           // sayfa başlığında ve arama sonucunda görünen hali
+  slogan:    "Söz, nişan, nikah",               // ismin altında duran tek satır
+  baslik:    "Söz, nişan ve nikah",             // sayfa başlığında ve arama sonucunda görünen hali
   sehir:     "İstanbul",                       // çalıştığın şehir
   telefon:   "0554 453 37 34",                 // ekranda görünen numara
   arama:     "+905544533734",                  // tel: bağlantısı için, ülke kodlu
@@ -148,11 +148,17 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
 .sec-lead{margin:16px 0 0;max-width:52ch;color:var(--muted);line-height:1.72;font-size:.99rem}
 
 /* ---------- hizmetler ---------- */
-.svc{display:grid;gap:34px;margin-top:clamp(34px,5vw,58px)}
-@media(min-width:840px){.svc{grid-template-columns:repeat(2,1fr);gap:0} .svc-item{padding:0 clamp(20px,2.6vw,34px);border-left:1px solid var(--hair)} .svc-item:nth-child(odd){padding-left:0;border-left:0} .svc-item:nth-child(even){padding-right:0} .svc-item:nth-child(n+3){border-top:1px solid var(--hair);padding-top:clamp(28px,3vw,38px)} .svc-item p{max-width:46ch}}
-.svc-num{font-family:var(--serif);font-size:.9rem;letter-spacing:.14em;color:var(--neon)}
-.svc h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.35rem,2.2vw,1.6rem);line-height:1.25;margin:14px 0 0}
-.svc p{margin:12px 0 0;color:var(--muted);line-height:1.74;font-size:.94rem}
+.occ{margin-top:clamp(30px,4vw,46px)}
+.occ-line{font-family:var(--serif);font-weight:300;font-size:clamp(1.28rem,2.5vw,1.78rem);line-height:1.42;letter-spacing:-.005em;margin:0;max-width:42ch}
+.occ-note{margin:18px 0 0;max-width:48ch;color:var(--muted);font-size:.94rem;line-height:1.7}
+.work{margin-top:clamp(46px,6vw,76px);border-top:1px solid var(--hair);padding-top:clamp(34px,4vw,50px)}
+.work-head h3{font-family:var(--serif);font-weight:300;font-size:clamp(1.45rem,2.4vw,1.95rem);line-height:1.15;margin:0;letter-spacing:-.01em}
+.work-head p{margin:12px 0 0;max-width:52ch;color:var(--muted);font-size:.95rem;line-height:1.7}
+.work-grid{display:grid;gap:34px;margin-top:clamp(26px,3.5vw,40px)}
+.work-item h4{font-family:var(--serif);font-weight:400;font-size:1.08rem;line-height:1.3;margin:0}
+.work-item p{margin:10px 0 0;font-size:.92rem;line-height:1.72;color:var(--ink2)}
+@media(min-width:840px){.work-grid{grid-template-columns:repeat(2,1fr);gap:clamp(30px,3.4vw,44px) clamp(26px,3vw,46px)}
+.work-item p{max-width:44ch}}
 .inc{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:.79rem;color:var(--ink2)}
 .inc li{display:flex;gap:9px;align-items:baseline;opacity:.82}
 .inc li::before{content:'';flex:none;width:5px;height:5px;border-radius:50%;background:var(--neon);
@@ -268,7 +274,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
   <div class="wrap head-in">
     <a class="brand" href="#top">
       <b data-bind="marka">O&amp;D Organizasyon</b>
-      <span data-bind="slogan">Söz, nişan, açılış</span>
+      <span data-bind="slogan">Söz, nişan, nikah</span>
     </a>
     <nav class="nav" aria-label="Bölümler">
       <a href="#hizmetler">Hizmetler</a>
@@ -288,9 +294,9 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
       background:radial-gradient(circle,rgba(255,170,96,.34),rgba(255,170,96,0) 68%)"></div>
     <div class="wrap hero-grid">
       <div class="reveal">
-        <p class="eyebrow">Söz · Nişan · Açılış</p>
-        <h1>Söz, nişan ve açılış için masa, <em>ışık</em> ve fotoğraf köşesi kuruyoruz.</h1>
-        <p class="hero-sub">Doğum günü, baby shower, kurumsal etkinlik ve mezuniyet de aynı şekilde.</p>
+        <p class="eyebrow">Söz · Nişan · Nikah</p>
+        <h1>Söz, nişan ve nikah için masa, <em>ışık</em> ve fotoğraf köşesi kuruyoruz.</h1>
+        <p class="hero-sub">Açılış, doğum günü, baby shower, mezuniyet ve sünnet de aynı şekilde.</p>
         <p class="lead">Malzemesi de kurulumu da bizde. Siz sadece misafirlerinizi getiriyorsunuz.</p>
         <div class="cta-row">
           <a class="btn" href="#iletisim" data-wa>
@@ -312,10 +318,10 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
 
   <div class="strip" aria-hidden="true">
     <div class="strip-track">
-      <span>Söz masası</span><span>Nişan</span><span>Açılış</span><span>Doğum günü</span><span>Baby shower</span><span>Mezuniyet</span><span>Neon yazı</span><span>LED perde</span><span>Arka plan</span><span>Balon süsleme</span><span>Fotoğraf köşesi</span>
-      <span>Çiçek duvarı</span><span>Sandalye süsü</span><span>Karşılama masası</span><span>Kurulum · söküm</span>
-      <span>Söz masası</span><span>Nişan</span><span>Açılış</span><span>Doğum günü</span><span>Baby shower</span><span>Mezuniyet</span><span>Neon yazı</span><span>LED perde</span><span>Arka plan</span><span>Balon süsleme</span><span>Fotoğraf köşesi</span>
-      <span>Çiçek duvarı</span><span>Sandalye süsü</span><span>Karşılama masası</span><span>Kurulum · söküm</span>
+      <span>Söz</span><span>Nişan</span><span>Kına</span><span>Nikah</span><span>Düğün</span><span>Açılış</span><span>Doğum günü</span><span>Baby shower</span><span>Mezuniyet</span><span>Sünnet</span><span>Yıl dönümü</span><span>Kurumsal etkinlik</span>
+      
+      <span>Söz</span><span>Nişan</span><span>Kına</span><span>Nikah</span><span>Düğün</span><span>Açılış</span><span>Doğum günü</span><span>Baby shower</span><span>Mezuniyet</span><span>Sünnet</span><span>Yıl dönümü</span><span>Kurumsal etkinlik</span>
+      
     </div>
   </div>
 
@@ -323,60 +329,66 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
     <div class="wrap">
       <div class="sec-head reveal">
         <p class="label"><b>01</b><i></i>Hizmetler</p>
-        <h2>Dört hizmetimiz var.</h2>
+        <h2>Hangi etkinlikler için kuruyoruz?</h2>
         <p class="sec-lead">Listeyi kısa tutuyoruz. Yazmadığımız işi yapmıyoruz.</p>
       </div>
 
-      <div class="svc">
-        <article class="svc-item reveal">
-          <p class="svc-num">01</p>
-          <h3>Masa kurulumu</h3>
-          <p>Mekâna göre masa kuruyoruz. Örtü, runner, çiçek, mum, isim kartı ve sandalye süsü bizden. Kurulumu ve sökümü biz yapıyoruz.</p>
-          <ul class="inc">
-            <li>Masa örtüsü ve runner</li>
-            <li>Çiçek ve mum düzeni</li>
-            <li>İsim kartı, tepsi, aksesuar</li>
-            <li>Kurulum ve söküm</li>
-          </ul>
-        </article>
-        <article class="svc-item reveal">
-          <p class="svc-num">02</p>
-          <h3>Işıklandırma</h3>
-          <p>Neon yazı, LED perde, spot ve mum ışığı kuruyoruz. Işığı fotoğraf çekilecek yere göre ayarlıyoruz; yüzler karanlık çıkmasın diye.</p>
-          <p class="phrases-note">Neon yazı hazır geliyor; aşağıdaki listeden seçiyorsunuz, liste zamanla büyüyor.</p>
-          <ul class="phrases"><li>Hoşgeldiniz</li><li>Sözümüz söz gibi</li><li>Herşey aşk için</li></ul>
-          <ul class="inc">
-            <li>Neon yazı (hazır listeden)</li>
-            <li>LED perde</li>
-            <li>Spot ve ışık ayarı</li>
-            <li>Kablo ve priz</li>
-          </ul>
-        </article>
-        <article class="svc-item reveal">
-          <p class="svc-num">03</p>
-          <h3>Arka plan ve balon</h3>
-          <p>Etkinliğin arkasına stant kuruyoruz, üstüne balon ve kumaş. Fotoğraf köşesiyle birlikte çalışıyor.</p>
-          <ul class="inc">
-            <li>Arka plan stant</li>
-            <li>Balon süsleme</li>
-            <li>Kumaş veya tül</li>
-            <li>Kurulum ve söküm</li>
-          </ul>
-        </article>
-        <article class="svc-item reveal">
-          <p class="svc-num">04</p>
-          <h3>Fotoğraf köşesi</h3>
-          <p>Arka fon, çiçek duvarı, ışık ve aksesuar kuruyoruz. Misafirler telefonla fotoğraf çekiyor; köşe düzgün olunca o fotoğraflar da düzgün çıkıyor.</p>
-          <ul class="inc">
-            <li>Arka fon ve çiçek duvarı</li>
-            <li>Işık ve renk ayarı</li>
-            <li>Çerçeve, tabela, aksesuar</li>
-            <li>Kurulum ve söküm</li>
-          </ul>
-        </article>
+      <div class="occ reveal">
+        <p class="occ-line">Söz, nişan, kına, nikah, düğün, açılış, doğum günü, baby shower, mezuniyet, sünnet, yıl dönümü, kurumsal etkinlik.</p>
+        <p class="occ-note">Hepsinde aynı işi yapıyoruz: masa, ışık, arka plan ve fotoğraf köşesi.</p>
       </div>
 
-      <p class="note"><b>Sadece malzeme almak da olur.</b> Neon yazı, LED perde ve aksesuarı kurulum olmadan veriyoruz. Kiralama veya satın alma, ikisi de olur.</p>
+      <div class="work">
+        <div class="work-head reveal">
+          <h3>Neler kuruyoruz</h3>
+          <p>Dört iş var. Etkinliğe göre birkaçı bir arada oluyor.</p>
+        </div>
+        <div class="work-grid">
+          <article class="work-item reveal">
+            <h4>Masa kurulumu</h4>
+            <p>Mekâna göre masa kuruyoruz. Örtü, runner, çiçek, mum, isim kartı ve sandalye süsü bizden. Kurulumu ve sökümü biz yapıyoruz.</p>
+            <ul class="inc">
+              <li>Masa örtüsü ve runner</li>
+              <li>Çiçek ve mum düzeni</li>
+              <li>İsim kartı, tepsi, aksesuar</li>
+              <li>Kurulum ve söküm</li>
+            </ul>
+          </article>
+          <article class="work-item reveal">
+            <h4>Işıklandırma</h4>
+            <p>Neon yazı, LED perde, spot ve mum ışığı kuruyoruz. Işığı fotoğraf çekilecek yere göre ayarlıyoruz; yüzler karanlık çıkmasın diye.</p>
+            <p class="phrases-note">Neon yazı hazır geliyor; aşağıdaki listeden seçiyorsunuz, liste zamanla büyüyor.</p>
+            <ul class="phrases"><li>Hoşgeldiniz</li><li>Sözümüz söz gibi</li><li>Herşey aşk için</li></ul>
+            <ul class="inc">
+              <li>Neon yazı (hazır listeden)</li>
+              <li>LED perde</li>
+              <li>Spot ve ışık ayarı</li>
+              <li>Kablo ve priz</li>
+            </ul>
+          </article>
+          <article class="work-item reveal">
+            <h4>Arka plan ve balon</h4>
+            <p>Etkinliğin arkasına stant kuruyoruz, üstüne balon ve kumaş. Fotoğraf köşesiyle birlikte çalışıyor.</p>
+            <ul class="inc">
+              <li>Arka plan stant</li>
+              <li>Balon süsleme</li>
+              <li>Kumaş veya tül</li>
+              <li>Kurulum ve söküm</li>
+            </ul>
+          </article>
+          <article class="work-item reveal">
+            <h4>Fotoğraf köşesi</h4>
+            <p>Arka fon, çiçek duvarı, ışık ve aksesuar kuruyoruz. Misafirler telefonla fotoğraf çekiyor; köşe düzgün olunca o fotoğraflar da düzgün çıkıyor.</p>
+            <ul class="inc">
+              <li>Arka fon ve çiçek duvarı</li>
+              <li>Işık ve renk ayarı</li>
+              <li>Çerçeve, tabela, aksesuar</li>
+              <li>Kurulum ve söküm</li>
+            </ul>
+          </article>
+        </div>
+        <p class="note"><b>Sadece malzeme almak da olur.</b> Neon yazı, LED perde ve aksesuarı kurulum olmadan veriyoruz. Kiralama veya satın alma, ikisi de olur.</p>
+      </div>
     </div>
   </section>
 
@@ -494,7 +506,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
       <div class="about">
         <div class="ph about-ph reveal" data-label="Fotoğraf · masa kurulumu"></div>
         <div class="about-body reveal">
-          <p>Söz, nişan, açılış, doğum günü, baby shower, kurumsal etkinlik ve mezuniyet için aynı işi yapıyoruz.</p>
+          <p>Hangi etkinlik için kurarsak kuralım iş aynı: masa, ışık, arka plan ve fotoğraf köşesi.</p>
           <p><strong>Süsleme ve ışık yapıyoruz.</strong> Yemek, müzik ve fotoğrafçı işine girmiyoruz; onları ayrıca ayarlamanız gerekiyor.</p>
           <p>Tarihi, mekânı ve kişi sayısını söylüyorsunuz; gerisini biz planlıyoruz.</p>
           <p class="about-line">Önce mekâna bakıyoruz, ölçü alıyoruz, sonra teklif veriyoruz.</p>
@@ -529,7 +541,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
 
 <footer class="foot">
   <div class="wrap foot-in">
-    <span><b data-bind="marka">O&amp;D Organizasyon</b> &nbsp;·&nbsp; <span data-bind="slogan">Söz, nişan, açılış</span></span>
+    <span><b data-bind="marka">O&amp;D Organizasyon</b> &nbsp;·&nbsp; <span data-bind="slogan">Söz, nişan, nikah</span></span>
     <span>© <span data-yil>2026</span> <span data-bind="marka">O&amp;D Organizasyon</span></span>
   </div>
 </footer>
@@ -569,9 +581,9 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
     m.setAttribute('content', content);
     if (!m.parentNode) document.head.appendChild(m);
   };
-  meta('description', AYAR.marka + ' · ' + (AYAR.baslik || AYAR.slogan) + '. Masa kurulumu, ışıklandırma ve fotoğraf köşesi. Doğum günü, baby shower, kurumsal etkinlik ve mezuniyet için de. ' + AYAR.sehir + '.');
+  meta('description', 'Söz, nişan, kına, nikah, düğün, açılış, doğum günü, baby shower, mezuniyet, sünnet, yıl dönümü, kurumsal etkinlik için masa, ışık, arka plan ve fotoğraf köşesi kuruyoruz. ' + AYAR.sehir + '.');
   meta('og:title', AYAR.marka + ' · ' + (AYAR.baslik || AYAR.slogan));
-  meta('og:description', 'Söz, nişan ve açılış için masa, ışık ve fotoğraf köşesi. Doğum günü, baby shower, kurumsal etkinlik ve mezuniyet de olur.');
+  meta('og:description', 'Söz, nişan, kına, nikah, düğün, açılış, doğum günü, baby shower, mezuniyet, sünnet, yıl dönümü, kurumsal etkinlik için masa, ışık, arka plan ve fotoğraf köşesi kuruyoruz.');
   meta('og:type', 'website');
   meta('og:locale', 'tr_TR');
 
@@ -581,7 +593,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(1.95rem,4.6vw,3.15re
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
     name: AYAR.marka,
-    description: AYAR.slogan + ' · masa kurulumu, ışıklandırma, fotoğraf köşesi. Doğum günü, baby shower, kurumsal etkinlik ve mezuniyet için de.',
+    description: 'Söz, nişan, kına, nikah, düğün, açılış, doğum günü, baby shower, mezuniyet, sünnet, yıl dönümü, kurumsal etkinlik için masa kurulumu, ışıklandırma, arka plan ve balon, fotoğraf köşesi.',
     areaServed: AYAR.sehir
   };
   biz.telephone = String(AYAR.arama || AYAR.telefon);
